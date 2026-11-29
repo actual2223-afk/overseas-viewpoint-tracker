@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T23:42:37.188579+00:00",
+  "generated_at": "2026-11-29T07:32:47.606392+00:00",
   "cards_as_of": "2026-11-24",
-  "last_successful_check": "2026-11-28 23:42 UTC",
+  "last_successful_check": "2026-11-29 07:32 UTC",
   "mode": "自动发现已运行；正式观点卡仍为人工构建的已核快照",
   "coverage_claim": "A–H 已做首轮公开入口检查；X、授权研报、音频和外部渠道未证明穷尽",
   "cards": [
@@ -422,18 +422,6 @@
       "entity": "高盛"
     },
     {
-      "id": "LIVE-6f83bcd9a3fa",
-      "date": "2026-10-30",
-      "title": "Brookfield’s Connor Teskey on the Real Bottleneck in the AI Buildout",
-      "description": "官方 RSS 标题/简介：The bottleneck in the artificial intelligence (AI) buildout is neither capital nor demand, but rather the operational capability to develop land, secure a grid connection, and build the power supply, says Brookfield Asset Manageme",
-      "url": "https://www.goldmansachs.com/insights/series/exchanges-at-goldman-sachs/index.html",
-      "audio_url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD4354719969.mp3",
-      "source": "auto",
-      "found_at": "2026-11-24",
-      "reason": "新发现线索：仅核到 RSS 元数据，正文/音频说话人尚未核验，不能列为正式观点。",
-      "entity": "高盛"
-    },
-    {
       "id": "LIVE-f963ec01c774",
       "date": "2026-10-27",
       "title": "Goldman Sachs Chairman and CEO David Solomon on AI: Implementation, Accountability, and Jobs",
@@ -621,14 +609,14 @@
       "entity": "a16z",
       "status": "成功",
       "relevant_items": 1,
-      "checked_at": "2026-11-28T23:42:37.188579+00:00",
+      "checked_at": "2026-11-29T07:32:47.606392+00:00",
       "feed": "https://feeds.simplecast.com/JGE3yC0V"
     },
     {
       "entity": "高盛",
       "status": "成功",
-      "relevant_items": 4,
-      "checked_at": "2026-11-28T23:42:37.188579+00:00",
+      "relevant_items": 3,
+      "checked_at": "2026-11-29T07:32:47.606392+00:00",
       "feed": "https://feeds.megaphone.fm/GLD9218176758"
     }
   ]
