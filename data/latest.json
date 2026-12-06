@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T07:39:20.254346+00:00",
+  "generated_at": "2026-12-06T17:55:27.142443+00:00",
   "cards_as_of": "2026-11-24",
-  "last_successful_check": "2026-12-06 07:39 UTC",
+  "last_successful_check": "2026-12-06 17:55 UTC",
   "mode": "自动发现已运行；正式观点卡仍为人工构建的已核快照",
   "coverage_claim": "A–H 已做首轮公开入口检查；X、授权研报、音频和外部渠道未证明穷尽",
   "cards": [
@@ -359,6 +359,18 @@
   ],
   "leads": [
     {
+      "id": "LIVE-c132a2fb73ee",
+      "date": "2026-12-06",
+      "title": "Sam Altman: “We’re on the Eve of the Singularity”",
+      "description": "官方 RSS 标题/简介：Are we ready for AI to compress 1,000 years of invention into a year? Sam Altman says we’re on the eve of the singularity, and the strangest part may be the mismatch between machines working at machine speed and society adapting a",
+      "url": "https://a16z.simplecast.com/episodes/sam-altman-were-on-the-eve-of-the-singularity-SWw0UeIm",
+      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/c52b544f-0d10-4a4a-833f-109c0fe7fc7b/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=c52b544f-0d10-4a4a-833f-109c0fe7fc7b&feed=JGE3yC0V",
+      "source": "auto",
+      "found_at": "2026-12-06",
+      "reason": "新发现线索：仅核到 RSS 元数据，正文/音频说话人尚未核验，不能列为正式观点。",
+      "entity": "a16z"
+    },
+    {
       "id": "LIVE-d44976d875de",
       "date": "2026-12-02",
       "title": "How AI Is Reshaping the Workplace at Goldman Sachs",
@@ -620,15 +632,15 @@
     {
       "entity": "a16z",
       "status": "成功",
-      "relevant_items": 1,
-      "checked_at": "2026-12-06T07:39:20.254346+00:00",
+      "relevant_items": 2,
+      "checked_at": "2026-12-06T17:55:27.142443+00:00",
       "feed": "https://feeds.simplecast.com/JGE3yC0V"
     },
     {
       "entity": "高盛",
       "status": "成功",
       "relevant_items": 3,
-      "checked_at": "2026-12-06T07:39:20.254346+00:00",
+      "checked_at": "2026-12-06T17:55:27.142443+00:00",
       "feed": "https://feeds.megaphone.fm/GLD9218176758"
     }
   ]
