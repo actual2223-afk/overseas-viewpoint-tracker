@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T05:51:26.714112+00:00",
+  "generated_at": "2026-12-09T21:08:27.499853+00:00",
   "cards_as_of": "2026-11-24",
-  "last_successful_check": "2026-12-09 05:51 UTC",
+  "last_successful_check": "2026-12-09 21:08 UTC",
   "mode": "自动发现已运行；正式观点卡仍为人工构建的已核快照",
   "coverage_claim": "A–H 已做首轮公开入口检查；X、授权研报、音频和外部渠道未证明穷尽",
   "cards": [
@@ -437,18 +437,6 @@
       "entity": "高盛"
     },
     {
-      "id": "LIVE-121e8dab2fb3",
-      "date": "2026-11-09",
-      "title": "Scott Kupor on Building a16z and Rebuilding the Federal Workforce",
-      "description": "官方 RSS 标题/简介：Scott Kupor helped build a16z from three people into a firm with hundreds of employees. Now, as Director of the U.S. Office of Personnel Management, he’s applying some of the same lessons about talent, incentives, and organization",
-      "url": "https://a16z.simplecast.com/episodes/scott-kupor-on-building-a16z-and-rebuilding-the-federal-workforce-EU8R_X0j",
-      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/814b5550-5a9b-40b5-ae2f-991c65cbdc62/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=814b5550-5a9b-40b5-ae2f-991c65cbdc62&feed=JGE3yC0V",
-      "source": "auto",
-      "found_at": "2026-11-24",
-      "reason": "新发现线索：仅核到 RSS 元数据，正文/音频说话人尚未核验，不能列为正式观点。",
-      "entity": "a16z"
-    },
-    {
       "id": "L-GS-WALDRON",
       "date": "2026-11-04",
       "title": "John Waldron on GDP Growth, AI, and the M&A Outlook ",
@@ -644,15 +632,15 @@
     {
       "entity": "a16z",
       "status": "成功",
-      "relevant_items": 2,
-      "checked_at": "2026-12-09T05:51:26.714112+00:00",
+      "relevant_items": 1,
+      "checked_at": "2026-12-09T21:08:27.499853+00:00",
       "feed": "https://feeds.simplecast.com/JGE3yC0V"
     },
     {
       "entity": "高盛",
       "status": "成功",
       "relevant_items": 4,
-      "checked_at": "2026-12-09T05:51:26.714112+00:00",
+      "checked_at": "2026-12-09T21:08:27.499853+00:00",
       "feed": "https://feeds.megaphone.fm/GLD9218176758"
     }
   ]
