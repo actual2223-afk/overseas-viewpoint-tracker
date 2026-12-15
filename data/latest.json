@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T14:14:49.826966+00:00",
+  "generated_at": "2026-12-15T12:02:20.562685+00:00",
   "cards_as_of": "2026-11-24",
-  "last_successful_check": "2026-12-14 14:14 UTC",
+  "last_successful_check": "2026-12-15 12:02 UTC",
   "mode": "自动发现已运行；正式观点卡仍为人工构建的已核快照",
   "coverage_claim": "A–H 已做首轮公开入口检查；X、授权研报、音频和外部渠道未证明穷尽",
   "cards": [
@@ -359,6 +359,18 @@
   ],
   "leads": [
     {
+      "id": "LIVE-5084f5467c8f",
+      "date": "2026-12-15",
+      "title": "Finding Balance and Opportunity in a More Demanding Market",
+      "description": "官方 RSS 标题/简介：Investors will have to continue navigating a more demanding market environment in 2027 but the economic expansion should continue and may offer opportunities, Christian Mueller-Glissmann of Goldman Sachs Research and Alexandra Wil",
+      "url": "https://www.goldmansachs.com/insights/series/exchanges-at-goldman-sachs/index.html",
+      "audio_url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD5188834367.mp3",
+      "source": "auto",
+      "found_at": "2026-12-15",
+      "reason": "新发现线索：仅核到 RSS 元数据，正文/音频说话人尚未核验，不能列为正式观点。",
+      "entity": "高盛"
+    },
+    {
       "id": "LIVE-a29b65a53f30",
       "date": "2026-12-09",
       "title": "Why Scale Matters More in an Uncertain Economy",
@@ -633,14 +645,14 @@
       "entity": "a16z",
       "status": "成功",
       "relevant_items": 1,
-      "checked_at": "2026-12-14T14:14:49.826966+00:00",
+      "checked_at": "2026-12-15T12:02:20.562685+00:00",
       "feed": "https://feeds.simplecast.com/JGE3yC0V"
     },
     {
       "entity": "高盛",
       "status": "成功",
-      "relevant_items": 4,
-      "checked_at": "2026-12-14T14:14:49.826966+00:00",
+      "relevant_items": 5,
+      "checked_at": "2026-12-15T12:02:20.562685+00:00",
       "feed": "https://feeds.megaphone.fm/GLD9218176758"
     }
   ]
