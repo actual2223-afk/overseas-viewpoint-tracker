@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T02:41:32.964978+00:00",
+  "generated_at": "2026-12-22T10:19:33.331824+00:00",
   "cards_as_of": "2026-11-24",
-  "last_successful_check": "2026-12-22 02:41 UTC",
+  "last_successful_check": "2026-12-22 10:19 UTC",
   "mode": "自动发现已运行；正式观点卡仍为人工构建的已核快照",
   "coverage_claim": "A–H 已做首轮公开入口检查；X、授权研报、音频和外部渠道未证明穷尽",
   "cards": [
@@ -359,6 +359,18 @@
   ],
   "leads": [
     {
+      "id": "LIVE-20cd836f14ac",
+      "date": "2026-12-22",
+      "title": "What Rising Rates and AI Mean for US Banks and Asset Managers in 2027",
+      "description": "官方 RSS 标题/简介：Higher rates can help bank margins, but too many hikes may weigh on consumer and corporate borrowing. Goldman Sachs Research's Richard Ramsden and Alex Blostein discuss how rising rates and AI are shaping the outlook for banks and",
+      "url": "https://www.goldmansachs.com/insights/series/exchanges-at-goldman-sachs/index.html",
+      "audio_url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD9097459451.mp3",
+      "source": "auto",
+      "found_at": "2026-12-22",
+      "reason": "新发现线索：仅核到 RSS 元数据，正文/音频说话人尚未核验，不能列为正式观点。",
+      "entity": "高盛"
+    },
+    {
       "id": "LIVE-d632bbf736be",
       "date": "2026-12-17",
       "title": "Graham Capital on Macro Investing, AI, and Market Volatility",
@@ -657,14 +669,14 @@
       "entity": "a16z",
       "status": "成功",
       "relevant_items": 1,
-      "checked_at": "2026-12-22T02:41:32.964978+00:00",
+      "checked_at": "2026-12-22T10:19:33.331824+00:00",
       "feed": "https://feeds.simplecast.com/JGE3yC0V"
     },
     {
       "entity": "高盛",
       "status": "成功",
-      "relevant_items": 5,
-      "checked_at": "2026-12-22T02:41:32.964978+00:00",
+      "relevant_items": 6,
+      "checked_at": "2026-12-22T10:19:33.331824+00:00",
       "feed": "https://feeds.megaphone.fm/GLD9218176758"
     }
   ]
