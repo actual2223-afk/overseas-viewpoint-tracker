@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T10:10:35.606905+00:00",
+  "generated_at": "2026-12-23T19:01:47.080088+00:00",
   "cards_as_of": "2026-11-24",
-  "last_successful_check": "2026-12-23 10:10 UTC",
+  "last_successful_check": "2026-12-23 19:01 UTC",
   "mode": "自动发现已运行；正式观点卡仍为人工构建的已核快照",
   "coverage_claim": "A–H 已做首轮公开入口检查；X、授权研报、音频和外部渠道未证明穷尽",
   "cards": [
@@ -669,14 +669,14 @@
       "entity": "a16z",
       "status": "成功",
       "relevant_items": 1,
-      "checked_at": "2026-12-23T10:10:35.606905+00:00",
+      "checked_at": "2026-12-23T19:01:47.080088+00:00",
       "feed": "https://feeds.simplecast.com/JGE3yC0V"
     },
     {
       "entity": "高盛",
       "status": "成功",
       "relevant_items": 6,
-      "checked_at": "2026-12-23T10:10:35.606905+00:00",
+      "checked_at": "2026-12-23T19:01:47.080088+00:00",
       "feed": "https://feeds.megaphone.fm/GLD9218176758"
     }
   ]
