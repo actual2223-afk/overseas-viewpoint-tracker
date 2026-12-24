@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T10:27:46.504944+00:00",
+  "generated_at": "2026-12-24T18:47:36.911210+00:00",
   "cards_as_of": "2026-11-24",
-  "last_successful_check": "2026-12-24 10:27 UTC",
+  "last_successful_check": "2026-12-24 18:47 UTC",
   "mode": "自动发现已运行；正式观点卡仍为人工构建的已核快照",
   "coverage_claim": "A–H 已做首轮公开入口检查；X、授权研报、音频和外部渠道未证明穷尽",
   "cards": [
@@ -359,6 +359,18 @@
   ],
   "leads": [
     {
+      "id": "LIVE-c93549aa990c",
+      "date": "2026-12-24",
+      "title": "REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]",
+      "description": "官方 RSS 标题/简介：What did it take to turn a university browser project into the basis for a startup? Marc Andreessen joins investor Mike Maples Jr. on Starting Greatness to tell the story in his own words, from working on Mosaic at the University ",
+      "url": "https://a16z.simplecast.com/episodes/replay-the-journey-from-0-to-1-from-mosaic-to-netscape-december-16-2019-o3RfCG66",
+      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/37b3fbe5-2aae-4e09-b27a-de43cb179cbd/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=37b3fbe5-2aae-4e09-b27a-de43cb179cbd&feed=JGE3yC0V",
+      "source": "auto",
+      "found_at": "2026-12-24",
+      "reason": "新发现线索：仅核到 RSS 元数据，正文/音频说话人尚未核验，不能列为正式观点。",
+      "entity": "a16z"
+    },
+    {
       "id": "LIVE-20cd836f14ac",
       "date": "2026-12-22",
       "title": "What Rising Rates and AI Mean for US Banks and Asset Managers in 2027",
@@ -668,15 +680,15 @@
     {
       "entity": "a16z",
       "status": "成功",
-      "relevant_items": 1,
-      "checked_at": "2026-12-24T10:27:46.504944+00:00",
+      "relevant_items": 2,
+      "checked_at": "2026-12-24T18:47:36.911210+00:00",
       "feed": "https://feeds.simplecast.com/JGE3yC0V"
     },
     {
       "entity": "高盛",
       "status": "成功",
       "relevant_items": 6,
-      "checked_at": "2026-12-24T10:27:46.504944+00:00",
+      "checked_at": "2026-12-24T18:47:36.911210+00:00",
       "feed": "https://feeds.megaphone.fm/GLD9218176758"
     }
   ]
