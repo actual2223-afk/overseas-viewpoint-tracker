@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T01:11:54.517107+00:00",
+  "generated_at": "2026-12-28T11:38:04.422859+00:00",
   "cards_as_of": "2026-11-24",
-  "last_successful_check": "2026-12-28 01:11 UTC",
+  "last_successful_check": "2026-12-28 11:38 UTC",
   "mode": "自动发现已运行；正式观点卡仍为人工构建的已核快照",
   "coverage_claim": "A–H 已做首轮公开入口检查；X、授权研报、音频和外部渠道未证明穷尽",
   "cards": [
@@ -359,6 +359,18 @@
   ],
   "leads": [
     {
+      "id": "LIVE-03e358ed34bd",
+      "date": "2026-12-28",
+      "title": "REPLAY: Mellody Hobson and Ben Horowitz Talk Investing, Career, and Star Wars! [2016]",
+      "description": "官方 RSS 标题/简介：How did Mellody Hobson find her way into investing? In this conversation from the 2015 a16z Tech Summit, Hobson talks with Ben Horowitz about her path into finance, how she developed as an investor, and how she was reading the mar",
+      "url": "https://a16z.simplecast.com/episodes/replay-mellody-hobson-and-ben-horowitz-talk-investing-career-and-star-wars-2016-Oyeh0hmU",
+      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/9604bbcf-7c71-4ab5-8e4a-ed92628d1101/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=9604bbcf-7c71-4ab5-8e4a-ed92628d1101&feed=JGE3yC0V",
+      "source": "auto",
+      "found_at": "2026-12-28",
+      "reason": "新发现线索：仅核到 RSS 元数据，正文/音频说话人尚未核验，不能列为正式观点。",
+      "entity": "a16z"
+    },
+    {
       "id": "LIVE-c93549aa990c",
       "date": "2026-12-24",
       "title": "REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]",
@@ -680,15 +692,15 @@
     {
       "entity": "a16z",
       "status": "成功",
-      "relevant_items": 2,
-      "checked_at": "2026-12-28T01:11:54.517107+00:00",
+      "relevant_items": 3,
+      "checked_at": "2026-12-28T11:38:04.422859+00:00",
       "feed": "https://feeds.simplecast.com/JGE3yC0V"
     },
     {
       "entity": "高盛",
       "status": "成功",
       "relevant_items": 5,
-      "checked_at": "2026-12-28T01:11:54.517107+00:00",
+      "checked_at": "2026-12-28T11:38:04.422859+00:00",
       "feed": "https://feeds.megaphone.fm/GLD9218176758"
     }
   ]
