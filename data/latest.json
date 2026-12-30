@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T06:35:44.645442+00:00",
+  "generated_at": "2026-12-30T17:03:02.223911+00:00",
   "cards_as_of": "2026-11-24",
-  "last_successful_check": "2026-12-30 06:35 UTC",
+  "last_successful_check": "2026-12-30 17:03 UTC",
   "mode": "自动发现已运行；正式观点卡仍为人工构建的已核快照",
   "coverage_claim": "A–H 已做首轮公开入口检查；X、授权研报、音频和外部渠道未证明穷尽",
   "cards": [
@@ -359,6 +359,18 @@
   ],
   "leads": [
     {
+      "id": "LIVE-9d8e8ba10d06",
+      "date": "2026-12-30",
+      "title": "REPLAY: Straight Outta Compton, The Interview [2015]",
+      "description": "官方 RSS 标题/简介：How do you bring the story of N.W.A. to the screen? After an early screening of Straight Outta Compton , Ben Horowitz leads a conversation with N.W.A. founding member and film producer Ice Cube, director F. Gary Gray, and cast mem",
+      "url": "https://a16z.simplecast.com/episodes/replay-straight-outta-compton-the-interview-2015-xCz5OZFo",
+      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/ec530175-27c9-4068-ae29-d518178b4094/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=ec530175-27c9-4068-ae29-d518178b4094&feed=JGE3yC0V",
+      "source": "auto",
+      "found_at": "2026-12-30",
+      "reason": "新发现线索：仅核到 RSS 元数据，正文/音频说话人尚未核验，不能列为正式观点。",
+      "entity": "a16z"
+    },
+    {
       "id": "LIVE-8334bcbd5350",
       "date": "2026-12-29",
       "title": "REPLAY: Designing a Culture of Reinvention [2020]",
@@ -704,15 +716,15 @@
     {
       "entity": "a16z",
       "status": "成功",
-      "relevant_items": 4,
-      "checked_at": "2026-12-30T06:35:44.645442+00:00",
+      "relevant_items": 5,
+      "checked_at": "2026-12-30T17:03:02.223911+00:00",
       "feed": "https://feeds.simplecast.com/JGE3yC0V"
     },
     {
       "entity": "高盛",
       "status": "成功",
       "relevant_items": 5,
-      "checked_at": "2026-12-30T06:35:44.645442+00:00",
+      "checked_at": "2026-12-30T17:03:02.223911+00:00",
       "feed": "https://feeds.megaphone.fm/GLD9218176758"
     }
   ]
