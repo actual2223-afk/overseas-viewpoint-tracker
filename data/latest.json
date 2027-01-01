@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T17:29:13.933002+00:00",
+  "generated_at": "2027-01-01T23:43:09.418964+00:00",
   "cards_as_of": "2026-11-24",
-  "last_successful_check": "2027-01-01 17:29 UTC",
+  "last_successful_check": "2027-01-01 23:43 UTC",
   "mode": "自动发现已运行；正式观点卡仍为人工构建的已核快照",
   "coverage_claim": "A–H 已做首轮公开入口检查；X、授权研报、音频和外部渠道未证明穷尽",
   "cards": [
@@ -358,6 +358,18 @@
     }
   ],
   "leads": [
+    {
+      "id": "LIVE-67429d0ff92b",
+      "date": "2027-01-01",
+      "title": "REPLAY: Why We Should Be Optimistic About the Future [Jan, 2020]",
+      "description": "官方 RSS 标题/简介：Many skeptics thought the internet would never reach mass adoption, but today it’s shaping global culture, is integral to our lives -- and it's just the beginning. In this conversation from our 2019 innovation summit, Kevin Kelly ",
+      "url": "https://a16z.simplecast.com/episodes/replay-why-we-should-be-optimistic-about-the-future-jan-2020-4z3F8KSt",
+      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/cfbf2968-b9b1-4dc5-b715-48925e2e9d9a/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=cfbf2968-b9b1-4dc5-b715-48925e2e9d9a&feed=JGE3yC0V",
+      "source": "auto",
+      "found_at": "2027-01-01",
+      "reason": "新发现线索：仅核到 RSS 元数据，正文/音频说话人尚未核验，不能列为正式观点。",
+      "entity": "a16z"
+    },
     {
       "id": "LIVE-3dcea73e88b9",
       "date": "2026-12-31",
@@ -716,15 +728,15 @@
     {
       "entity": "a16z",
       "status": "成功",
-      "relevant_items": 6,
-      "checked_at": "2027-01-01T17:29:13.933002+00:00",
+      "relevant_items": 7,
+      "checked_at": "2027-01-01T23:43:09.418964+00:00",
       "feed": "https://feeds.simplecast.com/JGE3yC0V"
     },
     {
       "entity": "高盛",
       "status": "成功",
       "relevant_items": 4,
-      "checked_at": "2027-01-01T17:29:13.933002+00:00",
+      "checked_at": "2027-01-01T23:43:09.418964+00:00",
       "feed": "https://feeds.megaphone.fm/GLD9218176758"
     }
   ]
